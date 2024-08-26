@@ -85,11 +85,41 @@ build CMakeFiles/my_c___project.dir/five/5_5/Service5_5.cpp.obj: CXX_COMPILER__m
   OBJECT_DIR = CMakeFiles\my_c___project.dir
   OBJECT_FILE_DIR = CMakeFiles\my_c___project.dir\five\5_5
 
-build CMakeFiles/my_c___project.dir/six/Part6_2.cpp.obj: CXX_COMPILER__my_c___project_unscanned_Debug D$:/Project/my_cpp_project/six/Part6_2.cpp || cmake_object_order_depends_target_my_c___project
-  DEP_FILE = CMakeFiles\my_c___project.dir\six\Part6_2.cpp.obj.d
+build CMakeFiles/my_c___project.dir/six/Part6.cpp.obj: CXX_COMPILER__my_c___project_unscanned_Debug D$:/Project/my_cpp_project/six/Part6.cpp || cmake_object_order_depends_target_my_c___project
+  DEP_FILE = CMakeFiles\my_c___project.dir\six\Part6.cpp.obj.d
   FLAGS = -g -std=gnu++23 -fdiagnostics-color=always
   OBJECT_DIR = CMakeFiles\my_c___project.dir
   OBJECT_FILE_DIR = CMakeFiles\my_c___project.dir\six
+
+build CMakeFiles/my_c___project.dir/seven/Part7_1.cpp.obj: CXX_COMPILER__my_c___project_unscanned_Debug D$:/Project/my_cpp_project/seven/Part7_1.cpp || cmake_object_order_depends_target_my_c___project
+  DEP_FILE = CMakeFiles\my_c___project.dir\seven\Part7_1.cpp.obj.d
+  FLAGS = -g -std=gnu++23 -fdiagnostics-color=always
+  OBJECT_DIR = CMakeFiles\my_c___project.dir
+  OBJECT_FILE_DIR = CMakeFiles\my_c___project.dir\seven
+
+build CMakeFiles/my_c___project.dir/seven/Part7_3.cpp.obj: CXX_COMPILER__my_c___project_unscanned_Debug D$:/Project/my_cpp_project/seven/Part7_3.cpp || cmake_object_order_depends_target_my_c___project
+  DEP_FILE = CMakeFiles\my_c___project.dir\seven\Part7_3.cpp.obj.d
+  FLAGS = -g -std=gnu++23 -fdiagnostics-color=always
+  OBJECT_DIR = CMakeFiles\my_c___project.dir
+  OBJECT_FILE_DIR = CMakeFiles\my_c___project.dir\seven
+
+build CMakeFiles/my_c___project.dir/seven/Part7_4.cpp.obj: CXX_COMPILER__my_c___project_unscanned_Debug D$:/Project/my_cpp_project/seven/Part7_4.cpp || cmake_object_order_depends_target_my_c___project
+  DEP_FILE = CMakeFiles\my_c___project.dir\seven\Part7_4.cpp.obj.d
+  FLAGS = -g -std=gnu++23 -fdiagnostics-color=always
+  OBJECT_DIR = CMakeFiles\my_c___project.dir
+  OBJECT_FILE_DIR = CMakeFiles\my_c___project.dir\seven
+
+build CMakeFiles/my_c___project.dir/eight/Part8.cpp.obj: CXX_COMPILER__my_c___project_unscanned_Debug D$:/Project/my_cpp_project/eight/Part8.cpp || cmake_object_order_depends_target_my_c___project
+  DEP_FILE = CMakeFiles\my_c___project.dir\eight\Part8.cpp.obj.d
+  FLAGS = -g -std=gnu++23 -fdiagnostics-color=always
+  OBJECT_DIR = CMakeFiles\my_c___project.dir
+  OBJECT_FILE_DIR = CMakeFiles\my_c___project.dir\eight
+
+build CMakeFiles/my_c___project.dir/util/ArrayUtils.cpp.obj: CXX_COMPILER__my_c___project_unscanned_Debug D$:/Project/my_cpp_project/util/ArrayUtils.cpp || cmake_object_order_depends_target_my_c___project
+  DEP_FILE = CMakeFiles\my_c___project.dir\util\ArrayUtils.cpp.obj.d
+  FLAGS = -g -std=gnu++23 -fdiagnostics-color=always
+  OBJECT_DIR = CMakeFiles\my_c___project.dir
+  OBJECT_FILE_DIR = CMakeFiles\my_c___project.dir\util
 
 
 # =============================================================================
@@ -99,7 +129,7 @@ build CMakeFiles/my_c___project.dir/six/Part6_2.cpp.obj: CXX_COMPILER__my_c___pr
 #############################################
 # Link the executable my_c___project.exe
 
-build my_c___project.exe: CXX_EXECUTABLE_LINKER__my_c___project_Debug CMakeFiles/my_c___project.dir/main.cpp.obj CMakeFiles/my_c___project.dir/five/5_2/Chapter_5_2_2.cpp.obj CMakeFiles/my_c___project.dir/five/5_2/Chapter_5_2_3.cpp.obj CMakeFiles/my_c___project.dir/five/5_2/Service5_2.cpp.obj CMakeFiles/my_c___project.dir/five/5_4/Service5_4.cpp.obj CMakeFiles/my_c___project.dir/five/5_5/Service5_5.cpp.obj CMakeFiles/my_c___project.dir/six/Part6_2.cpp.obj
+build my_c___project.exe: CXX_EXECUTABLE_LINKER__my_c___project_Debug CMakeFiles/my_c___project.dir/main.cpp.obj CMakeFiles/my_c___project.dir/five/5_2/Chapter_5_2_2.cpp.obj CMakeFiles/my_c___project.dir/five/5_2/Chapter_5_2_3.cpp.obj CMakeFiles/my_c___project.dir/five/5_2/Service5_2.cpp.obj CMakeFiles/my_c___project.dir/five/5_4/Service5_4.cpp.obj CMakeFiles/my_c___project.dir/five/5_5/Service5_5.cpp.obj CMakeFiles/my_c___project.dir/six/Part6.cpp.obj CMakeFiles/my_c___project.dir/seven/Part7_1.cpp.obj CMakeFiles/my_c___project.dir/seven/Part7_3.cpp.obj CMakeFiles/my_c___project.dir/seven/Part7_4.cpp.obj CMakeFiles/my_c___project.dir/eight/Part8.cpp.obj CMakeFiles/my_c___project.dir/util/ArrayUtils.cpp.obj
   FLAGS = -g
   LINK_LIBRARIES = -lkernel32 -luser32 -lgdi32 -lwinspool -lshell32 -lole32 -loleaut32 -luuid -lcomdlg32 -ladvapi32
   OBJECT_DIR = CMakeFiles\my_c___project.dir

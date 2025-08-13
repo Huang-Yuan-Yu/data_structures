@@ -120,9 +120,113 @@ private:
         return low;
     }
 
+    void SimpleSelectSort(int array[], int length) {
+        for (int index = 0; index < length; index++) {
+            int minIndex = index;
+            for (int j = index + 1; j < length; j++) {
+                if (array[j] < array[minIndex]) {
+                    minIndex = j;
+                }
+            }
+            if (minIndex != index) {
+                swap(array[index], array[minIndex]);
+            }
+        }
+    }
+
+    void BuildBigRootHeap(int array[], int length) {
+        for (int index = length / 2; index > 0; index--) {
+            HeapAdjust(array, index, length);
+        }
+    }
+
+    void HeapAdjust(int array[], int root, int length) {
+        array[0] = array[root];
+        for (int index = 2 * root; index <= length; index *= 2) {
+            if (index < length && array[index] < array[index + 1]) {
+                index++;
+            }
+            if (array[0] >= array[index]) {
+                break;
+            }
+            array[root] = array[index];
+            root = index;
+        }
+        array[root] = array[0];
+    }
+
+    void HeapSort(int array[], int length) {
+        int dataLength = length - 1;
+        BuildBigRootHeap(array, dataLength);
+        for (int index = dataLength; index > 1; index--) {
+            swap(array[1], array[index]);
+            HeapAdjust(array, 1, index - 1);
+        }
+    }
+
+    void MergeArray(int array[], int copyArray[], int low, int middle, int high) {
+        int arrayI, arrayJ, copyArrayIndex;
+        for (arrayI = 0; arrayI <= high; arrayI++) {
+            copyArray[arrayI] = array[arrayI];
+        }
+        for (arrayI = low, arrayJ = middle + 1, copyArrayIndex = arrayI;
+             arrayI <= middle && arrayJ <= high;
+             copyArrayIndex++) {
+            if (copyArray[arrayI] <= copyArray[arrayJ]) {
+                array[copyArrayIndex] = copyArray[arrayI++];
+            } else {
+                array[copyArrayIndex] = array[arrayJ++];
+            }
+        }
+        while (arrayI <= middle) {
+            array[copyArrayIndex++] = copyArray[arrayI++];
+        }
+        while (arrayJ <= high) {
+            array[copyArrayIndex++] = copyArray[arrayJ++];
+        }
+    }
+
+    void MergeSort(int array[], int copyArray[], int low, int high) {
+        if (low >= high) {
+            return;
+        }
+        int middle = (low + high) / 2;
+        MergeSort(array, copyArray, low, middle);
+        MergeSort(array, copyArray, middle + 1, high);
+        MergeArray(array, copyArray, low, middle, high);
+    }
+
+    typedef struct LinkNode {
+        int data;
+        struct LinkNode *next;
+    } LinkNode, *LinkList;
+
+    typedef struct LinkQueue {
+        LinkNode *front, *rear;
+    } LinkQueue;
+
 public:
     void test() {
-        testSort();
+        testMergeArray();
+    }
+
+    static void testLinkNode() {
+        LinkQueue linkQueue[10];
+    }
+
+    void testMergeArray() {
+        int array[7] = {49, 38, 65, 97, 76, 13, 27};
+        int copyArray[7];
+        MergeSort(array, copyArray, 0, 6);
+        ArrayUtils::printArray(array, 7);
+        ArrayUtils::printArray(copyArray, 7);
+    }
+
+    void testHeapSort() {
+        int length9 = 9;
+        int heapArray[9] = {-1, 53, 17, 78, 9, 45, 65, 87, 32};
+        HeapSort(heapArray, length9);
+        ArrayUtils::printArray(heapArray, length9);
     }
 
     void testSort() {
@@ -142,10 +246,11 @@ public:
         memcpy(notSentryArray2, notSentryArray, sizeof(notSentryArray));
         int notSentryArray3[9];
         memcpy(notSentryArray3, notSentryArray, sizeof(notSentryArray));
+        int notSentryArray4[9];
+        memcpy(notSentryArray4, notSentryArray, sizeof(notSentryArray));
         notSentryStraightInsertionSort(notSentryArray, length9);
         BubbleSort(notSentryArray2, length9);
         QuickSort(notSentryArray3, 0, length9 - 1);
-
-        ArrayUtils::printArray(notSentryArray3, length9);
+        SimpleSelectSort(notSentryArray4, length9);
     }
 };

@@ -26,7 +26,7 @@ typedef struct BinaryTreeNode {
 
 typedef struct LinkNode {
     BinTN b;
-    struct LinkNode *LinkNode;
+    struct LinkNode *linkNode;
 } linkNode;
 typedef struct LinkQueue {
     linkNode *front, *rear;

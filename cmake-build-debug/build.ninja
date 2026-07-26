@@ -133,6 +133,20 @@ build CMakeFiles/data_structures.dir/util/ArrayUtils.cpp.obj: CXX_COMPILER__data
   OBJECT_DIR = CMakeFiles\data_structures.dir
   OBJECT_FILE_DIR = CMakeFiles\data_structures.dir\util
 
+build CMakeFiles/data_structures.dir/exam/ExamPaper2025.cpp.obj: CXX_COMPILER__data_structures_unscanned_Debug D$:/Project/computer_408/data_structures/exam/ExamPaper2025.cpp || cmake_object_order_depends_target_data_structures
+  CONFIG = Debug
+  DEP_FILE = CMakeFiles\data_structures.dir\exam\ExamPaper2025.cpp.obj.d
+  FLAGS = -g -std=gnu++23 -fdiagnostics-color=always
+  OBJECT_DIR = CMakeFiles\data_structures.dir
+  OBJECT_FILE_DIR = CMakeFiles\data_structures.dir\exam
+
+build CMakeFiles/data_structures.dir/exam/examPaper2024.cpp.obj: CXX_COMPILER__data_structures_unscanned_Debug D$:/Project/computer_408/data_structures/exam/examPaper2024.cpp || cmake_object_order_depends_target_data_structures
+  CONFIG = Debug
+  DEP_FILE = CMakeFiles\data_structures.dir\exam\examPaper2024.cpp.obj.d
+  FLAGS = -g -std=gnu++23 -fdiagnostics-color=always
+  OBJECT_DIR = CMakeFiles\data_structures.dir
+  OBJECT_FILE_DIR = CMakeFiles\data_structures.dir\exam
+
 
 # =============================================================================
 # Link build statements for EXECUTABLE target data_structures
@@ -141,7 +155,7 @@ build CMakeFiles/data_structures.dir/util/ArrayUtils.cpp.obj: CXX_COMPILER__data
 #############################################
 # Link the executable data_structures.exe
 
-build data_structures.exe: CXX_EXECUTABLE_LINKER__data_structures_Debug CMakeFiles/data_structures.dir/main.cpp.obj CMakeFiles/data_structures.dir/five/5_2/Chapter_5_2_2.cpp.obj CMakeFiles/data_structures.dir/five/5_2/Chapter_5_2_3.cpp.obj CMakeFiles/data_structures.dir/five/5_2/Service5_2.cpp.obj CMakeFiles/data_structures.dir/five/5_4/Service5_4.cpp.obj CMakeFiles/data_structures.dir/five/5_5/Service5_5.cpp.obj CMakeFiles/data_structures.dir/six/Part6.cpp.obj CMakeFiles/data_structures.dir/seven/Part7_1.cpp.obj CMakeFiles/data_structures.dir/seven/Part7_3.cpp.obj CMakeFiles/data_structures.dir/seven/Part7_4.cpp.obj CMakeFiles/data_structures.dir/eight/Part8.cpp.obj CMakeFiles/data_structures.dir/util/ArrayUtils.cpp.obj
+build data_structures.exe: CXX_EXECUTABLE_LINKER__data_structures_Debug CMakeFiles/data_structures.dir/main.cpp.obj CMakeFiles/data_structures.dir/five/5_2/Chapter_5_2_2.cpp.obj CMakeFiles/data_structures.dir/five/5_2/Chapter_5_2_3.cpp.obj CMakeFiles/data_structures.dir/five/5_2/Service5_2.cpp.obj CMakeFiles/data_structures.dir/five/5_4/Service5_4.cpp.obj CMakeFiles/data_structures.dir/five/5_5/Service5_5.cpp.obj CMakeFiles/data_structures.dir/six/Part6.cpp.obj CMakeFiles/data_structures.dir/seven/Part7_1.cpp.obj CMakeFiles/data_structures.dir/seven/Part7_3.cpp.obj CMakeFiles/data_structures.dir/seven/Part7_4.cpp.obj CMakeFiles/data_structures.dir/eight/Part8.cpp.obj CMakeFiles/data_structures.dir/util/ArrayUtils.cpp.obj CMakeFiles/data_structures.dir/exam/ExamPaper2025.cpp.obj CMakeFiles/data_structures.dir/exam/examPaper2024.cpp.obj
   CONFIG = Debug
   FLAGS = -g
   LINK_LIBRARIES = -lkernel32 -luser32 -lgdi32 -lwinspool -lshell32 -lole32 -loleaut32 -luuid -lcomdlg32 -ladvapi32

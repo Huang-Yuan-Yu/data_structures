@@ -17,4 +17,8 @@ add_executable(data_structures main.cpp
         eight/Part8.cpp
         util/ArrayUtils.cpp
         util/ArrayUtils.h
+        exam/ExamPaper2025.cpp
+        exam/ExamPaper2025.h
+        exam/examPaper2024.cpp
+        exam/examPaper2024.h
 )
